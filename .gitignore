@@ -94,6 +94,8 @@ backend_simple/uploads/
 *.bmp
 *.tiff
 *.dcm
+!screenshots/
+!screenshots/**
 
 # Temporary Files
 *.tmp

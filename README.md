@@ -188,51 +188,81 @@ NeuroSymbolic-AI-System-For-Explainable-Brain-Tumour-Analysis-main/
 
 ## Visual Walkthrough
 
-### Authentication & Clinical Workspace
-| Login Interface | Doctor Dashboard |
-| :---: | :---: |
-| ![Login Page](screenshots/login.png)<br>*Secure role-based authentication for doctors and students* | ![Doctor Dashboard](screenshots/Doctor%20Dashboard.png)<br>*Main interface for clinicians with patient management and AI analysis* |
+### Login Interface
+![Login Page](screenshots/login.png)
+*Secure role-based authentication for doctors and students*
 
-### AI-Powered Diagnosis, Segmentation & Reasoning
-| MRI Analysis | Detailed Segmentation & Heatmaps |
-| :---: | :---: |
-| ![MRI Analysis](screenshots/Analysis%20page.png)<br>*Real-time tumor classification with confidence scores* | ![Detailed Analysis](screenshots/Analysis%20page%202.png)<br>*Comprehensive AI analysis with segmentation and heatmaps* |
+### Doctor Dashboard
+![Doctor Dashboard](screenshots/Doctor%20Dashboard.png)
+*Main interface for clinicians with patient management and AI analysis*
 
-| Neurosymbolic Classification & Reasoning | Treatment Recommendations |
-| :---: | :---: |
-| ![Tumor Classification](screenshots/Tumour%20Classification%20and%20reasoning.png)<br>*AI-powered tumor classification with symbolic reasoning* | ![Classification Details](screenshots/Tumour%20Classificationa%20dn%20reasoning%202.png)<br>*Detailed reasoning and treatment recommendations* |
+### AI-Powered Diagnosis & Analysis
+![MRI Analysis](screenshots/Analysis%20page.png)
+*Real-time tumor classification with confidence scores*
 
-### Multi-Modal Genomic Integration
-| Multi-Modal AI | Molecular & Genetic Profiling |
-| :---: | :---: |
-| ![Multi-Modal AI](screenshots/Multi-modal%20analysis.png)<br>*Integration of MRI imaging with genetic data* | ![Genomic Analysis](screenshots/mutli-modal%20analysis%202.png)<br>*Genetic markers (IDH, MGMT) and molecular profiling* |
+![Detailed Analysis](screenshots/Analysis%20page%202.png)
+*Comprehensive AI analysis with segmentation and heatmaps*
 
-### System Pipeline, 3D Architecture & Federated Learning
-| System Pipeline | Federated Learning Hub |
-| :---: | :---: |
-| ![System Pipeline](screenshots/System%20Pipeline.png)<br>*End-to-end AI processing pipeline visualization* | ![Federated Learning](screenshots/federated%20learnign%20hub.png)<br>*Collaborative multi-institutional AI training platform* |
+### Neurosymbolic Reasoning
+![Tumor Classification](screenshots/Tumour%20Classification%20and%20reasoning.png)
+*AI-powered tumor classification with symbolic reasoning*
 
-| 3D Neural Network Visualization | Layer-by-Layer Network Explanation |
-| :---: | :---: |
-| ![3D Brain Architecture](screenshots/3D%20Brain%20Explanation.png)<br>*Interactive 3D visualization of neural network architecture* | ![3D Brain Details](screenshots/3D%20Brain%20Explanation2.png)<br>*Detailed layer-by-layer network explanation* |
+![Classification Details](screenshots/Tumour%20Classificationa%20dn%20reasoning%202.png)
+*Detailed reasoning and treatment recommendations*
 
-### Patient Tracking & Longitudinal Comparison
-| Longitudinal Patient Graphs | Before / After Scan Comparison |
-| :---: | :---: |
-| ![Patient Graphs](screenshots/Graph%20of%20patients.png)<br>*Longitudinal patient data and treatment progress* | ![Before/After Comparison](screenshots/comaprison%20page.png)<br>*Side-by-side scan comparison with growth analysis* |
+### Multi-Modal Analysis
+![Multi-Modal AI](screenshots/Multi-modal%20analysis.png)
+*Integration of MRI imaging with genetic data*
 
-### Student Learning Lab & NeuroEdu Bot
-| Brain Anatomy Learning | Interns Learning Hub |
-| :---: | :---: |
-| ![Brain Cells](screenshots/Brain%20cells.png)<br>*Interactive brain anatomy and cell structure education* | ![Learning Platform](screenshots/Interns%20leaning%20page.png)<br>*Dedicated training module for medical students* |
+![Genomic Analysis](screenshots/mutli-modal%20analysis%202.png)
+*Genetic markers (IDH, MGMT) and molecular profiling*
 
-| Tumor Types Library | Tumor Pathology Details |
-| :---: | :---: |
-| ![Tumor Types](screenshots/Tumours%20Types%20page.png)<br>*Comprehensive tumor classification library* | ![Tumor Details](screenshots/Tumour%20Types%20page%202.png)<br>*Detailed tumor characteristics and pathology* |
+### System Pipeline & Architecture
+![System Pipeline](screenshots/System%20Pipeline.png)
+*End-to-end AI processing pipeline visualization*
 
-| Diagnosis Quiz Challenge (IoU Scoring) | NeuroEdu AI Chatbot |
-| :---: | :---: |
-| ![Interactive Quiz](screenshots/Diagonisis%20quiz.png)<br>*Gamified learning with real-time feedback and IoU scoring* | ![AI Chatbot](screenshots/chatbot.png)<br>*Google Gemini-powered educational assistant for medical queries* |
+### 3D Neural Network Visualization
+![3D Brain Architecture](screenshots/3D%20Brain%20Explanation.png)
+*Interactive 3D visualization of neural network architecture*
+
+![3D Brain Details](screenshots/3D%20Brain%20Explanation2.png)
+*Detailed layer-by-layer network explanation*
+
+### Patient Tracking & Comparison
+![Patient Graphs](screenshots/Graph%20of%20patients.png)
+*Longitudinal patient data and treatment progress*
+
+![Before/After Comparison](screenshots/comaprison%20page.png)
+*Side-by-side scan comparison with growth analysis*
+
+### Educational Features
+
+#### Brain Anatomy Learning
+![Brain Cells](screenshots/Brain%20cells.png)
+*Interactive brain anatomy and cell structure education*
+
+#### Tumor Types Library
+![Tumor Types](screenshots/Tumours%20Types%20page.png)
+*Comprehensive tumor classification library*
+
+![Tumor Details](screenshots/Tumour%20Types%20page%202.png)
+*Detailed tumor characteristics and pathology*
+
+#### Diagnosis Quiz Challenge
+![Interactive Quiz](screenshots/Diagonisis%20quiz.png)
+*Gamified learning with real-time feedback and IoU scoring*
+
+#### Interns Learning Hub
+![Learning Platform](screenshots/Interns%20leaning%20page.png)
+*Dedicated training module for medical students*
+
+### NeuroEdu AI Chatbot
+![AI Chatbot](screenshots/chatbot.png)
+*Google Gemini-powered educational assistant for medical queries*
+
+### Federated Learning Hub
+![Federated Learning](screenshots/federated%20learnign%20hub.png)
+*Collaborative multi-institutional AI training platform*
 
 ---
 
